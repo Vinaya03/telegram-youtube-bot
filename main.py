@@ -6,7 +6,7 @@ from yt_dlp import YoutubeDL
 
 # --- Configuration ---
 # IMPORTANT: Replace "YOUR_TELEGRAM_BOT_TOKEN" with your new, secret token from BotFather.
-TELEGRAM_TOKEN = "8430588435:AAGtIQl-1GZgtr8VsQwe4qMF-1N4knYbvUs" 
+TELEGRAM_TOKEN = "8430588435:AAFtEgy_-A67Ovgr9ibOiB1DtDB6fs8gyoU" 
 
 if TELEGRAM_TOKEN == "YOUR_TELEGRAM_BOT_TOKEN":
     print("Please replace 'YOUR_TELEGRAM_BOT_TOKEN' with your actual bot token.")
@@ -180,3 +180,4 @@ def main() -> None:
 
 if __name__ == '__main__':
     main()
+
