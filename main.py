@@ -5,11 +5,11 @@ from telegram.ext import Application, CommandHandler, MessageHandler, filters, C
 from yt_dlp import YoutubeDL
 
 # --- Configuration ---
-# IMPORTANT: Replace "YOUR_TELEGRAM_BOT_TOKEN" with your new, secret token from BotFather.
-TELEGRAM_TOKEN = "8430588435:AAFtEgy_-A67Ovgr9ibOiB1DtDB6fs8gyoU" 
+# This securely reads the token from the environment variables on the deployment server.
+TELEGRAM_TOKEN = os.environ.get("TELEGRAM_TOKEN")
 
-if TELEGRAM_TOKEN == "YOUR_TELEGRAM_BOT_TOKEN":
-    print("Please replace 'YOUR_TELEGRAM_BOT_TOKEN' with your actual bot token.")
+if not TELEGRAM_TOKEN:
+    print("ERROR: TELEGRAM_TOKEN environment variable not set!")
     exit()
 
 # --- Logging Setup ---
@@ -180,4 +180,3 @@ def main() -> None:
 
 if __name__ == '__main__':
     main()
-
